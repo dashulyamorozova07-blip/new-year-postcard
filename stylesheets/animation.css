@@ -1,0 +1,154 @@
+@keyframes colorChange {
+  0% {
+    background-color: #fe80d9; /* розовый */
+  }
+  50% {
+    background-color: #9b96ff; /* фиолетовый */
+  }
+  100% {
+    background-color: #fe80d9; /* снова розовый */
+  }
+}
+@keyframes glow {
+  0% {
+    text-shadow: 0 0 0.3vw rgba(255, 255, 255, 0.4),
+      0 0 0.6vw rgba(255, 255, 255, 0.2);
+  }
+  50% {
+    text-shadow: 0 0 1vw rgba(255, 255, 255, 1),
+      0 0 2vw rgba(255, 255, 255, 0.7);
+  }
+  100% {
+    text-shadow: 0 0 0.3vw rgba(255, 255, 255, 0.4),
+      0 0 0.6vw rgba(255, 255, 255, 0.2);
+  }
+}
+
+@keyframes blueColor {
+  0% {
+    fill: #3860ff;
+  }
+  50% {
+    fill: #ff1c75;
+  }
+  100% {
+    fill: #3860ff;
+  }
+}
+
+@keyframes pinkColor {
+  0% {
+    fill: #ff1c75;
+  }
+  50% {
+    fill: #3860ff;
+  }
+  100% {
+    fill: #ff1c75;
+  }
+}
+
+/* Анимация покачивания */
+@keyframes swing {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(10deg);
+  }
+  50% {
+    transform: rotate(0deg);
+  }
+  75% {
+    transform: rotate(-10deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes mirrorMove {
+  0%,
+  40% {
+    transform: scaleX(1); /* обычное положение */
+  }
+  41%,
+  60% {
+    transform: scaleX(-1); /* зеркально */
+  }
+  61%,
+  100% {
+    transform: scaleX(1); /* обратно в обычное положение */
+  }
+}
+/* Анимация свечения */
+@keyframes glow-2 {
+  0% {
+    box-shadow: 0 0 4px rgba(255, 255, 255, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 12px rgba(255, 255, 255, 1);
+  }
+  100% {
+    box-shadow: 0 0 4px rgba(255, 255, 255, 0.5);
+  }
+}
+
+/* Падение снежинок */
+@keyframes fall {
+  0% {
+    top: -2%;
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
+
+@keyframes slowSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fastSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes colorShift {
+  0% {
+    filter: none;
+  }
+  50% {
+    filter: hue-rotate(60deg) brightness(1.2);
+  }
+  100% {
+    filter: none;
+  }
+}
+
+@keyframes dotColorChange {
+  0%,
+  50%,
+  100% {
+    background-color: #3860fe;
+  }
+  25%,
+  75% {
+    background-color: #fe80d9;
+  }
+}

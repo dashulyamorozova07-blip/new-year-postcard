@@ -1,0 +1,7 @@
+@font-face {
+  font-family: "Santa Catarina Regular";
+  src: url("../fonts/Santa\ Catarina.ttf") format("truetype");
+  src: url("../fonts/Santa\ Catarina.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
